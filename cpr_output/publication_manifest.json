@@ -1,12 +1,12 @@
 {
-  "actual_data_date": "20261216",
+  "actual_data_date": "20261217",
   "freshness": {
     "display": "Source session verified",
     "status": "known"
   },
-  "generated_at_utc": "2026-12-16T20:17:12+00:00",
+  "generated_at_utc": "2026-12-17T17:13:16+00:00",
   "history": {
-    "cached_sessions": 322,
+    "cached_sessions": 323,
     "oldest_cached_date": "20250826",
     "requested_sessions": 252
   },
@@ -14,7 +14,7 @@
   "schema_version": 1,
   "source": {
     "attempted_dates": [
-      "20261216"
+      "20261217"
     ],
     "mode": "latest_available",
     "name": "NSE UDI bhavcopy"
